@@ -8,7 +8,7 @@
           "update_info_url": "https://fiptoolkit.github.io/fip-toolkit/go2econtact/changelog.html",
           "applications": {
             "gecko": {
-              "strict_min_version": "128.0"
+              "strict_min_version": "115.0"
             }
           }
         }
