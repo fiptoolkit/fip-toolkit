@@ -1,0 +1,18 @@
+{
+  "addons": {
+    "{a1b2c3d4-e5f6-7890-abcd-ef1234567890}": {
+      "updates": [
+        {
+          "version": "1.0",
+          "update_link": "https://fip-toolkit.fr/CHEMIN/copymove-1.0.xpi",
+          "update_info_url": "https://fiptoolkit.github.io/fip-toolkit/copymove/changelog.html",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "115.0"
+            }
+          }
+        }
+      ]
+    }
+  }
+}
