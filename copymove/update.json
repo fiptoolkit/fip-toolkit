@@ -3,8 +3,8 @@
     "{a1b2c3d4-e5f6-7890-abcd-ef1234567890}": {
       "updates": [
         {
-          "version": "1.1",
-          "critical": true,
+          "version": "1.0",
+          "critical": false,
           "update_link": "https://fip-toolkit.fr/copymove/download/request.php",
           "update_info_url": "https://fiptoolkit.github.io/fip-toolkit/copymove/changelog.html",
           "applications": {
